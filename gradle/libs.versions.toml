@@ -3,7 +3,7 @@
 agp = "9.5.1"
 kotlin = "2.4.21"
 ksp = "2.3.13"
-hilt = "2.60.1"
+hilt = "2.61"
 androidxHilt = "1.4.0"
 coroutines = "1.11.0"
 serialization = "1.12.0"
